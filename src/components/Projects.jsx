@@ -1,4 +1,5 @@
 import React from "react";
+import { ArrowUpRight } from "lucide-react";
 import Section from "./Section";
 import { useLocale } from "../locale-context";
 
@@ -7,8 +8,7 @@ export default function Projects({ onSelect }) {
 
   return (
     <Section id="projects" title={t.projectsTitle}>
-      <p className="font-mono text-xs text-cyan-400/60 -mt-2 mb-6 flex items-center gap-2">
-        <span />
+      <p className="font-mono text-xs text-neutral-400 -mt-2 mb-6">
         {t.projectsHint}
       </p>
 
@@ -17,21 +17,26 @@ export default function Projects({ onSelect }) {
           <div
             key={proj.role}
             onClick={() => onSelect(proj)}
-            className="edu-card p-6 cursor-pointer group transition-all duration-300 hover:border-cyan-400/70 hover:shadow-[0_0_24px_rgba(0,229,255,0.18)] hover:-translate-y-0.5 relative overflow-hidden"
+            className="edu-card p-6 cursor-pointer group"
           >
             <div className="flex items-start justify-between gap-4">
-              <div>
-                <p className="font-display font-semibold text-base text-white ">
-                  {proj.role}
-                  <span className="text-cyan-400 font-normal">
-                  [{proj.org}]
-              </span>
-                </p>
+              <div className="flex-1">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-display font-semibold text-base sm:text-lg text-neutral-900 group-hover:text-black transition-colors">
+                    {proj.role}
+                  </span>
+                  <span className="px-2 py-0.5 text-[11px] font-mono font-medium text-neutral-600 bg-neutral-100 rounded border border-neutral-200/80">
+                    {proj.org}
+                  </span>
+                </div>
                 {proj.description && (
-                  <p className="text-xs text-slate-300/80 mt-2 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-neutral-600 mt-2.5 leading-relaxed">
                     {proj.description}
                   </p>
                 )}
+              </div>
+              <div className="w-8 h-8 rounded-full flex items-center justify-center text-neutral-400 group-hover:text-neutral-900 group-hover:bg-neutral-100 transition-all shrink-0 mt-0.5">
+                <ArrowUpRight size={16} />
               </div>
             </div>
           </div>

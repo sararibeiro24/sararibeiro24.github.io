@@ -9,9 +9,18 @@ export default function Volunteering() {
     <Section id="volunteering" title={t.volunteeringTitle}>
       <div className="space-y-4">
         {content.volunteering.map((v) => (
-          <div key={v.org} className="edu-card p-5">
-            <p className="font-display font-semibold text-sm text-white">{v.org} <span className="text-cyan-400 font-normal text-xs font-mono">/ {v.role}</span></p>
-            <p className="text-xs text-slate-400 mt-2 leading-relaxed">{v.text}</p>
+          <div key={v.org} className="edu-card p-6">
+            <div className="flex flex-wrap items-baseline gap-2">
+              <span className="font-display font-semibold text-base text-neutral-900">
+                {v.org}
+              </span>
+              <span className="text-neutral-500 text-xs font-mono">
+                / {v.role}
+              </span>
+            </div>
+            <p className="text-xs sm:text-sm text-neutral-600 mt-2 leading-relaxed">
+              {v.text}
+            </p>
           </div>
         ))}
       </div>

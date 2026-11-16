@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { ExternalLink } from "lucide-react";
 import { GITHUB_USERNAME } from "../constants";
 import { useLocale } from "../locale-context";
 
@@ -37,33 +38,29 @@ export default function GithubCommitCount() {
   }, []);
 
   return (
-    <div className="edu-card w-full p-4 text-left">
-      <div className="flex items-center justify-between gap-3">
-        <div>
-          <p className="text-sm font-semibold text-slate-100">{t.thisWeek}</p>
-          <p className="mt-1 text-[10px] uppercase tracking-widest text-slate-400 font-mono">
-            {t.last7Days}
-          </p>
-        </div>
-        <span className="font-mono text-xs font-semibold text-cyan-400" aria-hidden="true">
-          GH
-        </span>
+    <div className="edu-card w-full p-5 text-left">
+      <div>
+        <p className="text-sm font-semibold text-neutral-900">{t.thisWeek}</p>
+        <p className="mt-0.5 text-[10px] uppercase tracking-widest text-neutral-500 font-mono">
+          {t.last7Days}
+        </p>
       </div>
-      <div className="mt-4 flex items-baseline gap-2" aria-live="polite">
-        <span className="text-3xl font-semibold text-cyan-300">
+      <div className="mt-3 flex items-baseline gap-2" aria-live="polite">
+        <span className="text-3xl font-bold font-display text-neutral-900 tracking-tight">
           {result.status === "success" ? result.count : result.status === "loading" ? "—" : "!"}
         </span>
-        <span className="text-xs text-slate-300">
+        <span className="text-xs text-neutral-500 font-medium">
           {result.status === "error" ? t.loadError : t.commits}
         </span>
       </div>
       <a
-        className="mt-3 inline-block text-xs text-slate-400 transition-colors hover:text-cyan-300"
+        className="mt-3 inline-flex items-center gap-1 text-xs text-neutral-500 font-medium hover:text-neutral-900 transition-colors"
         href={`https://github.com/${GITHUB_USERNAME}`}
         target="_blank"
         rel="noreferrer"
       >
-        {t.githubProfile}
+        <span>{t.githubProfile}</span>
+        <ExternalLink size={12} />
       </a>
     </div>
   );

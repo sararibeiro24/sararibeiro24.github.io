@@ -10,17 +10,17 @@ export default function Education() {
     <Section id="education" title={t.educationTitle}>
       <div className="space-y-4">
         {content.education.map((edu) => (
-          <div key={edu.name} className="edu-card p-6 flex gap-4">
-            <div className="edu-ring w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
-              <GraduationCap size={22} />
+          <div key={edu.name} className="edu-card p-6 flex items-start gap-4">
+            <div className="w-11 h-11 rounded-xl bg-neutral-100 border border-neutral-200/80 text-neutral-800 flex items-center justify-center shrink-0">
+              <GraduationCap size={20} />
             </div>
             <div>
-              <p className="font-mono text-xs text-cyan-400/70">{edu.when}</p>
-              <p className="font-display font-semibold text-lg text-white mt-1">{edu.name}</p>
-              <p className="text-xs mt-2 flex items-center gap-1 text-slate-400 font-mono uppercase tracking-wider">
-                <MapPin size={14} className="text-cyan-400" /> {edu.where}
+              <p className="font-mono text-xs text-neutral-500">{edu.when}</p>
+              <p className="font-display font-semibold text-base sm:text-lg text-neutral-900 mt-1">{edu.name}</p>
+              <p className="text-xs mt-2 flex items-center gap-1.5 text-neutral-500 font-mono uppercase tracking-wider">
+                <MapPin size={13} className="text-neutral-400" /> {edu.where}
               </p>
-              <p className="text-xs mt-4 max-w-xl leading-relaxed text-slate-400">{edu.text}</p>
+              <p className="text-xs sm:text-sm mt-3 max-w-xl leading-relaxed text-neutral-600">{edu.text}</p>
             </div>
           </div>
         ))}

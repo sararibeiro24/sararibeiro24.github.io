@@ -7,7 +7,7 @@ export default function Build() {
 
   return (
     <Section id="build" title={t.buildTitle}>
-      <p className="text-slate-300 leading-relaxed max-w-xl text-sm font-light">
+      <p className="text-neutral-600 leading-relaxed max-w-xl text-sm sm:text-base font-normal">
         {t.buildDescription}
       </p>
     </Section>
