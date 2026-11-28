@@ -1,10 +1,13 @@
 import React from "react";
-import { X, ExternalLink } from "lucide-react";
+import { X, ExternalLink, ArrowUpRight } from "lucide-react";
+import { GithubFilledIcon } from "./Icons";
 import { useLocale } from "../locale-context";
 
 export default function ProjectModal({ project, onClose }) {
   const { t } = useLocale();
   if (!project) return null;
+
+  const isGithub = project.info?.includes("github.com");
 
   return (
     <div
@@ -58,8 +61,18 @@ export default function ProjectModal({ project, onClose }) {
                 onClick={(e) => e.stopPropagation()}
                 className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-full bg-neutral-900 text-white hover:bg-neutral-800 transition-all shadow-xs"
               >
-                <span>{project.linkLabel || t.viewProject}</span>
-                <ExternalLink size={13} />
+                {isGithub ? (
+                  <>
+                    <GithubFilledIcon className="w-4 h-4 shrink-0" />
+                    <span>{project.linkLabel || t.source}</span>
+                    <ArrowUpRight size={14} className="shrink-0" />
+                  </>
+                ) : (
+                  <>
+                    <span>{project.linkLabel || t.viewProject}</span>
+                    <ExternalLink size={13} className="shrink-0" />
+                  </>
+                )}
               </a>
             )}
           </div>

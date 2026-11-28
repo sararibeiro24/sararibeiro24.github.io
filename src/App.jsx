@@ -46,6 +46,7 @@ export default function App() {
           <Hero />
           <Build />
           <Education />
+          <Experience />
           <Projects onSelect={setSelectedProject} />
           <ProjectModal
             project={selectedProject || selectedActivity}
@@ -54,7 +55,6 @@ export default function App() {
               setSelectedActivity(null);
             }}
           />
-          <Experience />
           <Activities onSelect={setSelectedActivity} />
           <Skills />
           <Languages />
