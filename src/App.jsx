@@ -12,6 +12,7 @@ import Volunteering from "./components/Volunteering";
 import Socials from "./components/Socials";
 import Activities from "./components/Activities";
 import Footer from "./components/Footer";
+import VibingWidget from "./components/VibingWidget";
 import { LocaleProvider } from "./locale";
 
 export default function App() {
@@ -39,20 +40,29 @@ export default function App() {
 
   return (
     <LocaleProvider>
-      <div>
+      <div className="min-h-screen bg-white text-neutral-900 selection:bg-neutral-200">
         <NavBar />
-        <Hero />
-        <Build />
-        <Education />
-        <Projects onSelect={setSelectedProject} />
-        <ProjectModal project={selectedProject || selectedActivity} onClose={() => { setSelectedProject(null); setSelectedActivity(null); }} />
-        <Experience />
-        <Activities onSelect={setSelectedActivity} />
-        <Skills />
-        <Languages />
-        <Volunteering />
-        <Socials />
+        <main>
+          <Hero />
+          <Build />
+          <Education />
+          <Experience />
+          <Projects onSelect={setSelectedProject} />
+          <ProjectModal
+            project={selectedProject || selectedActivity}
+            onClose={() => {
+              setSelectedProject(null);
+              setSelectedActivity(null);
+            }}
+          />
+          <Activities onSelect={setSelectedActivity} />
+          <Skills />
+          <Languages />
+          <Volunteering />
+          <Socials />
+        </main>
         <Footer />
+        <VibingWidget />
       </div>
     </LocaleProvider>
   );

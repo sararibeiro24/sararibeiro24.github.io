@@ -1,25 +1,35 @@
 import React from "react";
 import { useLocale } from "../locale-context";
 
-export default function Header() {
+export default function NavBar() {
   const { language, setLanguage, t } = useLocale();
 
   return (
-    <header className="site-nav sticky top-3 z-20 mx-auto w-[calc(100%-2rem)] max-w-6xl rounded-2xl">
-      <div className="flex min-h-16 items-center justify-between gap-6 px-5 py-3 sm:px-7">
-        <a href="#top" className="font-display flex shrink-0 items-center font-bold text-white">
-          Sara Ribeiro
+    <header className="site-nav sticky top-3 z-30 mx-auto w-[calc(100%-2rem)] max-w-6xl rounded-2xl">
+      <div className="flex min-h-14 items-center justify-between gap-4 px-4 py-2.5 sm:px-6">
+        <a href="#top" className="flex items-center gap-2 group">
+          <span className="font-display font-bold text-neutral-900 text-sm sm:text-base tracking-tight">
+            Sara Ribeiro
+          </span>
         </a>
-        <div className="flex items-center gap-5">
-          <nav aria-label={t.navLabel} className="hidden flex-wrap items-center justify-end gap-x-5 gap-y-2 text-xs font-mono font-semibold uppercase tracking-widest text-slate-300 sm:flex">
+
+        <div className="flex items-center gap-3 sm:gap-5">
+          <nav
+            aria-label={t.navLabel}
+            className="hidden items-center gap-4 text-xs font-medium text-neutral-600 md:flex"
+          >
             <a href="#build" className="nav-link">{t.build}</a>
             <a href="#education" className="nav-link">{t.education}</a>
-            <a href="#projects" className="nav-link">{t.projects}</a>
             <a href="#experience" className="nav-link">{t.experience}</a>
+            <a href="#projects" className="nav-link">{t.projects}</a>
             <a href="#activities" className="nav-link">{t.activities}</a>
             <a href="#skills" className="nav-link">{t.skills}</a>
-            <a href="#contact" className="nav-contact">{t.contact}</a>
           </nav>
+
+          <a href="#contact" className="nav-contact text-xs">
+            {t.contact}
+          </a>
+
           <div className="language-switch" role="group" aria-label={t.languageLabel}>
             {["en", "pt"].map((option) => (
               <button

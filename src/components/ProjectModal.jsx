@@ -1,36 +1,53 @@
 import React from "react";
-import { X, ExternalLink } from "lucide-react";
+import { X, ExternalLink, ArrowUpRight } from "lucide-react";
+import { GithubFilledIcon } from "./Icons";
 import { useLocale } from "../locale-context";
 
 export default function ProjectModal({ project, onClose }) {
   const { t } = useLocale();
   if (!project) return null;
 
+  const isGithub = project.info?.includes("github.com");
+
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-in fade-in duration-200" onClick={onClose}>
-      <div className="edu-card max-w-xl w-full p-7 sm:p-8 relative bg-[#030712] border border-cyan-500/50 shadow-[0_0_40px_rgba(0,229,255,0.25)] rounded-lg text-left" onClick={(e) => e.stopPropagation()}>
-        <div className="flex items-start justify-between gap-4 border-b border-cyan-950/80 pb-4">
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-neutral-900/40 backdrop-blur-sm animate-in fade-in duration-200"
+      onClick={onClose}
+    >
+      <div
+        className="max-w-xl w-full p-6 sm:p-8 relative bg-white border border-neutral-200 shadow-2xl rounded-2xl text-left"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="flex items-start justify-between gap-4 border-b border-neutral-100 pb-4">
           <div>
-            <span className="text-[11px] font-mono text-cyan-400 uppercase tracking-widest">{project.org}</span>
-            <h3 className="text-xl sm:text-2xl font-display font-bold text-white mt-1">{project.role}</h3>
+            <span className="text-[11px] font-mono text-neutral-500 uppercase tracking-widest font-semibold">
+              {project.org}
+            </span>
+            <h3 className="text-xl sm:text-2xl font-display font-bold text-neutral-900 mt-1">
+              {project.role}
+            </h3>
           </div>
 
-          <button onClick={onClose} className="p-1.5 rounded text-slate-400 hover:text-white hover:bg-cyan-950/60 border border-transparent hover:border-cyan-500/40 transition-all font-mono text-xs flex items-center gap-1" aria-label={t.close}>
-            <span className="hidden sm:inline text-[10px] uppercase text-slate-500">ESC</span>
+          <button
+            onClick={onClose}
+            className="p-1.5 rounded-lg text-neutral-400 hover:text-neutral-900 hover:bg-neutral-100 transition-colors flex items-center gap-1.5"
+            aria-label={t.close}
+          >
+            <span className="hidden sm:inline text-[10px] uppercase font-mono text-neutral-400">ESC</span>
             <X size={18} />
           </button>
         </div>
 
-        <div className="mt-6">
+        <div className="mt-5">
           {project.description && (
-            <p className="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed bg-cyan-950/30 p-3.5 rounded border border-cyan-500/20">
+            <p className="text-xs sm:text-sm text-neutral-700 mb-5 leading-relaxed bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/60 font-normal">
               {project.description}
             </p>
           )}
-          <ul className="space-y-3 text-xs sm:text-sm text-slate-300">
+          <ul className="space-y-3 text-xs sm:text-sm text-neutral-600">
             {project.points?.map((point, idx) => (
-              <li key={idx} className="flex items-start gap-3 leading-relaxed">
-                <span className="text-cyan-400 font-mono text-xs mt-0.5">▪</span>
+              <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
+                <span className="w-1.5 h-1.5 rounded-full bg-neutral-800 mt-2 shrink-0" />
                 <span>{point}</span>
               </li>
             ))}
@@ -42,10 +59,20 @@ export default function ProjectModal({ project, onClose }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
-                className="inline-flex items-center gap-2 text-xs font-mono text-cyan-400 border border-cyan-400/30 px-3 py-2 rounded hover:bg-cyan-400/10 transition-all"
+                className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-full bg-neutral-900 text-white hover:bg-neutral-800 transition-all shadow-xs"
               >
-                <ExternalLink size={14} />
-                {project.linkLabel || t.viewProject}
+                {isGithub ? (
+                  <>
+                    <GithubFilledIcon className="w-4 h-4 shrink-0" />
+                    <span>{project.linkLabel || t.source}</span>
+                    <ArrowUpRight size={14} className="shrink-0" />
+                  </>
+                ) : (
+                  <>
+                    <span>{project.linkLabel || t.viewProject}</span>
+                    <ExternalLink size={13} className="shrink-0" />
+                  </>
+                )}
               </a>
             )}
           </div>
