@@ -3,13 +3,54 @@ import { MessageCircle, X, Send } from "lucide-react";
 import { useLocale } from "../locale-context";
 import { AI_ASSISTANT_URL } from "../constants";
 
+const CLIENT_ID_KEY = "ai-client-id";
+let memoryClientId;
+
+// Random ID for this browser, used only for the question limit
+function getClientId() {
+  const newId = () => globalThis.crypto?.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+  try {
+    let id = window.localStorage.getItem(CLIENT_ID_KEY);
+    if (!id) {
+      id = newId();
+      window.localStorage.setItem(CLIENT_ID_KEY, id);
+    }
+    return id;
+  } catch {
+    // storage blocked: keep the ID in memory until the page is reloaded
+    memoryClientId ??= newId();
+    return memoryClientId;
+  }
+}
+
 export default function AiAssistant() {
   const { t } = useLocale();
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const [remaining, setRemaining] = useState(null);
+  const [showRemaining, setShowRemaining] = useState(true);
   const listRef = useRef(null);
+
+  // asks the worker how many questions are left, without using one
+  const refreshRemaining = async () => {
+    try {
+      const res = await fetch(AI_ASSISTANT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ status: true, clientId: getClientId() }),
+      });
+      const data = await res.json();
+      setRemaining(res.ok && typeof data.remaining === "number" ? data.remaining : null);
+    } catch {
+      setRemaining(null);
+    }
+  };
+
+  useEffect(() => {
+    if (open) refreshRemaining();
+  }, [open]);
 
   useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight, behavior: "smooth" });
@@ -30,13 +71,23 @@ export default function AiAssistant() {
       const res = await fetch(AI_ASSISTANT_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message, history }),
+        body: JSON.stringify({ message, history, clientId: getClientId() }),
       });
+      if (res.status === 429) {
+        setRemaining(0);
+        setMessages((m) => [
+          ...m.map((x) => (x === userMessage ? { ...x, error: true } : x)),
+          { sender: "ai", text: t.aiRateLimit, error: true },
+        ]);
+        return;
+      }
       const data = await res.json();
       if (!res.ok || !data.reply) throw new Error(data.error || res.statusText);
       setMessages((m) => [...m, { sender: "ai", text: data.reply }]);
+      if (typeof data.remaining === "number") setRemaining(data.remaining);
     } catch (error) {
       console.error("AI assistant request failed:", error);
+      refreshRemaining();
       setMessages((m) => [
         ...m.map((x) => (x === userMessage ? { ...x, error: true } : x)),
         { sender: "ai", text: t.aiError, error: true },
@@ -101,6 +152,22 @@ export default function AiAssistant() {
 
             {loading && <p className="w-fit rounded-2xl bg-neutral-100 px-3.5 py-2 text-neutral-500">{t.aiThinking}</p>}
           </div>
+
+          {showRemaining && remaining !== null && (
+            <div className="mx-3 flex items-center justify-between rounded-t-xl bg-neutral-900 px-3 py-1.5 text-xs text-white">
+              <span>
+                {t.aiRemaining}: {remaining}
+              </span>
+              <button
+                type="button"
+                onClick={() => setShowRemaining(false)}
+                aria-label={t.close}
+                className="rounded p-0.5 text-neutral-300 hover:text-white"
+              >
+                <X size={13} />
+              </button>
+            </div>
+          )}
 
           <form
             onSubmit={(e) => {

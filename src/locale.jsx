@@ -34,8 +34,8 @@ const translations = {
     skillsTitle: "Technical skills",
     languagesTitle: "Languages",
     volunteeringTitle: "Volunteering",
-    contactTitle: "Let's build something",
-    tagline: "Always curious. Always building.",
+    contactTitle: "What's next?",
+    tagline: "Get in touch!",
     close: "Close modal",
     viewProject: "View Project",
     source: "Source",
@@ -60,8 +60,10 @@ const translations = {
     aiSend: "Send",
     aiThinking: "Thinking...",
     aiError: "Sorry, the assistant is unavailable right now. Try again later.",
+    aiRateLimit: "You've reached the question limit. Please try again later (within 30 minutes).",  
+    aiRemaining: "Questions available",
   },
-  pt: {
+    pt: {
     navLabel: "Navegação principal",
     languageLabel: "Idioma",
     build: "Build",
@@ -84,8 +86,8 @@ const translations = {
     skillsTitle: "Competências técnicas",
     languagesTitle: "Idiomas",
     volunteeringTitle: "Voluntariado",
-    contactTitle: "Vamos construir algo",
-    tagline: "Sempre curiosa. Sempre a construir.",
+    contactTitle: "O que se segue?",
+    tagline: "Entra em contacto!",
     close: "Fechar janela",
     viewProject: "Ver projeto",
     source: "Código",
@@ -110,8 +112,9 @@ const translations = {
     aiSend: "Enviar",
     aiThinking: "A pensar...",
     aiError: "Desculpa, o assistente não está disponível de momento. Tenta mais tarde.",
-  },
-};
+    aiRateLimit: "Atingiste o limite de perguntas. Tenta novamente mais tarde (no máximo, daqui a 30 minutos).",  },
+    aiRemaining: "Perguntas Disponíveis",
+  };
 
 const portugueseContent = {
   experience: [
@@ -163,6 +166,16 @@ const portugueseContent = {
     },
   ],
   projects: [
+    {
+      role: "Portfólio Pessoal",
+      org: "React & Cloudflare Workers",
+      description: "Portfólio pessoal bilingue construído com React e Tailwind CSS, incluindo um assistente de IA próprio com Cloudflare Worker e Gemini API.",
+      points: [
+        "Desenho e implementação de uma interface minimalista, responsiva e bilingue (EN/PT) com React, Vite e Tailwind CSS.",
+        "Integração de um assistente de IA através de uma Cloudflare Worker como proxy seguro para a Gemini API, alimentado automaticamente por um cv.json gerado no build.",
+        "Automatização da recolha de estatísticas de contribuições do GitHub e deploy contínuo para o GitHub Pages via GitHub Actions.",
+      ],
+    },
     {
       role: "Serial Link Layer Protocol",
       org: "C",
