@@ -79,6 +79,17 @@ export const EDUCATION = [
 
 export const PROJECTS = [
   {
+    role: "Personal Portfolio",
+    org: "React & Cloudflare Workers",
+    description: "Bilingual portfolio built with React and Tailwind CSS, featuring a custom AI assistant powered by a Cloudflare Worker and the Gemini API.",
+    points: [
+      "Designed and built a minimalist, responsive bilingual interface (EN/PT) using React, Vite and Tailwind CSS.",
+      "Built an AI assistant with a Cloudflare Worker as a proxy to the Gemini API, keeping the API key out of the frontend.",
+      "Implemented per-browser and per-IP rate limiting with Durable Objects, balancing abuse protection with visitors on shared networks.",
+      "Automated daily GitHub contribution stats updates and deployment to GitHub Pages with GitHub Actions.",
+    ],
+  },
+  {
     role: "Serial Link Layer Protocol ",
     org: "C",
     description: "Reliable data link layer protocol implemented in C over a serial interface (RS-232), supporting frame framing, byte stuffing, and Stop-and-Wait ARQ error control for file transfers.",

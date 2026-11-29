@@ -19,14 +19,13 @@ export default function Experience() {
                 {job.org}
               </span>
             </div>
-            <ul className="mt-3 text-xs sm:text-sm text-neutral-600 space-y-2">
+            <div className="mt-3 text-xs sm:text-sm text-neutral-600 space-y-2">
               {job.points.map((p) => (
-                <li key={p} className="flex items-start gap-2.5 leading-relaxed">
-                  <span className="w-1.5 h-1.5 rounded-full bg-neutral-700 mt-2 shrink-0" />
-                  <span>{p}</span>
-                </li>
+                <p key={p} className="leading-relaxed">
+                  {p}
+                </p>
               ))}
-            </ul>
+            </div>
           </div>
         ))}
       </div>

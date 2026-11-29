@@ -14,7 +14,7 @@ export default function Socials() {
   const { t } = useLocale();
 
   return (
-    <Section id="contact" title={t.contactTitle}>
+    <Section id="contact" title={t.contactTitle} centered>
       <p className="mt-1 text-center text-sm text-neutral-500 font-normal">
         {t.tagline}
       </p>
