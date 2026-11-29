@@ -215,7 +215,20 @@ const portugueseContent = {
   activities: [
     {
       org: "BEST Porto",
+      role: "Topic Intern - EBEC’27",
+      when: "Nov 2026 — Presente",
+      description: "Apoio na preparação, definição de tópicos e execução de Case Study, Innovative Design e Hackathon.",
+      points: [
+        "Participar em sessões de brainstorming e reuniões de testes para definir os desafios.",
+        "Apoiar na seleção e definição dos tópicos de Case Study, Innovative Design e Hackathon.",
+        "Colaborar com os Topic Responsibles na preparação dos guiões (briefs) e apresentações aos participantes.",
+        "Dar apoio aos organizadores e participantes durante a competição.",
+      ],
+    },
+    {
+      org: "BEST Porto",
       role: "IT Responsible - SciTeCh 26",
+      when: "Ago 2026 — Out 2026",
       description: "Responsável pelo desenvolvimento e manutenção de IT da SciTeCh.",
       info: "https://scitech.bestporto.org/",
       linkLabel: "Ver Website",
