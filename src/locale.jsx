@@ -51,6 +51,15 @@ const translations = {
     vibingTitle: "Vibing with Sara",
     vibingAudioPause: "Pause ambient audio",
     vibingAudioPlay: "Play ambient audio",
+    aiButton: "Ask AI",
+    aiTitle: "Ask Pipo about Sara",
+    aiWelcome: "Hi! I'm Pipo, Sara's AI assistant. Ask me about her experience, projects or skills.",
+    aiSubtitle: "AI assistant",
+    aiSuggestions: ["What has Sara worked on?", "Which languages does she know?", "How can I contact her?"],
+    aiPlaceholder: "Type a question...",
+    aiSend: "Send",
+    aiThinking: "Thinking...",
+    aiError: "Sorry, the assistant is unavailable right now. Try again later.",
   },
   pt: {
     navLabel: "Navegação principal",
@@ -92,6 +101,15 @@ const translations = {
     vibingTitle: "Vibing with Sara",
     vibingAudioPause: "Pause audio",
     vibingAudioPlay: "Play audio",
+    aiButton: "Perguntar à IA",
+    aiTitle: "Pergunta ao Pipo sobre a Sara",
+    aiWelcome: "Olá! Sou o Pipo, o assistente de IA da Sara. Pergunta-me sobre a experiência, os projetos ou as competências dela.",
+    aiSubtitle: "Assistente de IA",
+    aiSuggestions: ["Em que é que a Sara já trabalhou?", "Que linguagens é que ela domina?", "Como posso contactá-la?"],
+    aiPlaceholder: "Escreve uma pergunta...",
+    aiSend: "Enviar",
+    aiThinking: "A pensar...",
+    aiError: "Desculpa, o assistente não está disponível de momento. Tenta mais tarde.",
   },
 };
 
@@ -197,7 +215,20 @@ const portugueseContent = {
   activities: [
     {
       org: "BEST Porto",
+      role: "Topic Intern - EBEC’27",
+      when: "Nov 2026 — Presente",
+      description: "Apoio na preparação, definição de tópicos e execução de Case Study, Innovative Design e Hackathon.",
+      points: [
+        "Participar em sessões de brainstorming e reuniões de testes para definir os desafios.",
+        "Apoiar na seleção e definição dos tópicos de Case Study, Innovative Design e Hackathon.",
+        "Colaborar com os Topic Responsibles na preparação dos guiões (briefs) e apresentações aos participantes.",
+        "Dar apoio aos organizadores e participantes durante a competição.",
+      ],
+    },
+    {
+      org: "BEST Porto",
       role: "IT Responsible - SciTeCh 26",
+      when: "Ago 2026 — Out 2026",
       description: "Responsável pelo desenvolvimento e manutenção de IT da SciTeCh.",
       info: "https://scitech.bestporto.org/",
       linkLabel: "Ver Website",

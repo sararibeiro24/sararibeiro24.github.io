@@ -53,6 +53,8 @@ export const VOLUNTEER = [
 
 export const GITHUB_USERNAME = "sararibeiro24";
 
+export const AI_ASSISTANT_URL = "https://sara-ai-assistant.saramribeiro24.workers.dev";
+
 export const SOCIALS = [
   { name: "LinkedIn", href: "https://www.linkedin.com/in/sara-ribeiro-8357023b6/", image: "linkedin" },
   { name: "GitHub", href: `https://github.com/${GITHUB_USERNAME}`, image: "github" },
@@ -129,7 +131,20 @@ export const PROJECTS = [
 export const ACTIVITIES = [
   {
     org: "BEST Porto",
+    role: "Topic Intern - EBEC’27",
+    when: "Nov 2026 — Present",
+    description: "Supporting the preparation, topic definition and running of Case Study, Innovative Design and Hackathon.",
+    points: [
+      "Participate in brainstorming sessions and testing meetings to define competition topics.",
+      "Support the selection and definition of the Case Study, Innovative Design and Hackathon challenges.",
+      "Work with the Topic Responsibles on the briefs and assist with their presentations to participants.",
+      "Support organisers and participants during the event.",
+    ],
+  },
+  {
+    org: "BEST Porto",
     role: "IT Responsible - SciTeCh 26 ",
+    when: "Aug 2026 — Oct 2026",
     description: "Responsible for IT development and maintenance of SciTeCh.",
     info: "https://scitech.bestporto.org/",
     linkLabel: "View Website",

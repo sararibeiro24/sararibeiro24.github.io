@@ -21,6 +21,9 @@ export default function Activities({ onSelect }) {
           >
             <div className="flex items-start justify-between gap-4">
               <div className="flex-1">
+                {activity.when && (
+                  <p className="text-neutral-500 text-xs font-mono mb-1">{activity.when}</p>
+                )}
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="font-display font-semibold text-base sm:text-lg text-neutral-900 group-hover:text-black transition-colors">
                     {activity.role}
