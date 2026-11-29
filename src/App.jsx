@@ -13,6 +13,7 @@ import Socials from "./components/Socials";
 import Activities from "./components/Activities";
 import Footer from "./components/Footer";
 import VibingWidget from "./components/VibingWidget";
+import AiAssistant from "./components/AiAssistant";
 import { LocaleProvider } from "./locale";
 
 export default function App() {
@@ -63,6 +64,7 @@ export default function App() {
         </main>
         <Footer />
         <VibingWidget />
+        <AiAssistant />
       </div>
     </LocaleProvider>
   );

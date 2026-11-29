@@ -53,6 +53,8 @@ export const VOLUNTEER = [
 
 export const GITHUB_USERNAME = "sararibeiro24";
 
+export const AI_ASSISTANT_URL = "https://sara-ai-assistant.saramribeiro24.workers.dev";
+
 export const SOCIALS = [
   { name: "LinkedIn", href: "https://www.linkedin.com/in/sara-ribeiro-8357023b6/", image: "linkedin" },
   { name: "GitHub", href: `https://github.com/${GITHUB_USERNAME}`, image: "github" },
