@@ -5,8 +5,9 @@ export const EXPERIENCE = [
     org: "Faculty of Engineering, University of Porto",
     when: "Sept 2026 — Present",
     points: [
-      "Guided student teams throughout course projects, fostering teamwork and best practices.Supported professors with progress monitoring and constructive evaluation of student deliverables"
-    ]
+      "Supervised first-year engineering teams across orientation and semester-long project milestones, providing ongoing guidance during classes and project reviews.",
+      "Supported students' academic onboarding while cultivating essential engineering practices in team collaboration, communication, and time management.",
+    ],
   },
   {
     role: "Research Intern",

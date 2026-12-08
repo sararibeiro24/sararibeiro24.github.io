@@ -98,11 +98,11 @@ const translations = {
     githubProfile: "Ver perfil do GitHub",
     downloadCV: "Descarregar CV",
     curriculumVitae: "Curriculum Vitae • PDF",
-    vibingPaused: "Paused",
-    vibingPlaying: "Playing",
-    vibingTitle: "Vibing with Sara",
-    vibingAudioPause: "Pause audio",
-    vibingAudioPlay: "Play audio",
+    vibingPaused: "Em pausa",
+    vibingPlaying: "A tocar",
+    vibingTitle: "Vibing com a Sara",
+    vibingAudioPause: "Pausar áudio ambiente",
+    vibingAudioPlay: "Tocar áudio ambiente",
     aiButton: "Perguntar à IA",
     aiTitle: "Pergunta ao Pipo sobre a Sara",
     aiWelcome: "Olá! Sou o Pipo, o assistente de IA da Sara. Pergunta-me sobre a experiência, os projetos ou as competências dela.",
@@ -112,9 +112,10 @@ const translations = {
     aiSend: "Enviar",
     aiThinking: "A pensar...",
     aiError: "Desculpa, o assistente não está disponível de momento. Tenta mais tarde.",
-    aiRateLimit: "Atingiste o limite de perguntas. Tenta novamente mais tarde (no máximo, daqui a 30 minutos).",  },
-    aiRemaining: "Perguntas Disponíveis",
-  };
+    aiRateLimit: "Atingiste o limite de perguntas. Tenta novamente mais tarde (no máximo, daqui a 30 minutos).",
+    aiRemaining: "Perguntas disponíveis",
+  },
+};
 
 const portugueseContent = {
   experience: [
@@ -123,7 +124,8 @@ const portugueseContent = {
       org: "Faculdade de Engenharia, Universidade do Porto",
       when: "Set 2026 — Presente",
       points: [
-        "Orientação de equipas de estudantes ao longo dos projetos das unidades curriculares, fomentando o trabalho em equipa e boas práticas. Apoio aos docentes na monitorização do progresso e avaliação construtiva das entregas dos alunos.",
+        "Supervisão de equipas de estudantes de 1.º ano desde a semana de orientação até aos projetos semestrais, com acompanhamento contínuo nas aulas e revisões de projeto.",
+        "Apoio à integração académica dos estudantes, promovendo boas práticas de engenharia em trabalho em equipa, comunicação e gestão de tempo.",
       ],
     },
     {
