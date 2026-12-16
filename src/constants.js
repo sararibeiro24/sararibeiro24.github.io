@@ -1,7 +1,7 @@
 
 export const EXPERIENCE = [
   {
-    role: "TA Teaching Assistant",
+    role: "Teaching Assistant",
     org: "Faculty of Engineering, University of Porto",
     when: "Sept 2026 — Present",
     points: [
@@ -10,7 +10,7 @@ export const EXPERIENCE = [
     ],
   },
   {
-    role: "Research Intern",
+    role: "Undergraduate Research Fellow (BII)",
     org: "INEGI",
     when: "Oct 2025 — Jun 2026",
     points: [
@@ -26,7 +26,7 @@ export const EXPERIENCE = [
     ],
   },
   {
-    role: "Store Operator",
+    role: "Store Assistant",
     org: "Pans & Company",
     when: "Jun 2024 — Jul 2025",
     points: [
@@ -36,10 +36,11 @@ export const EXPERIENCE = [
 ];
 
 export const SKILLS = [
-  { label: "Languages", items: ["C", "C++", "Java", "C#", "Python", "HTML/CSS", "Prolog"] },
-  { label: "Backend & Data", items: ["Node.js", "PHP", "Laravel", "PostgreSQL", "SQLite"] },
-  { label: "Systems & Tools", items: ["Git", "Linux", "Bash", "Docker", "VirtualBox", "Wireshark"] },
-  { label: "Data & XR", items: ["Power BI", "Unity (XR)", "Flutter", "Figma"] },
+  { label: "Programming Languages", items: ["C", "C++", "Java", "C#", "JavaScript", "Python", "PHP", "SQL"] },
+  { label: "Web Development", items: ["HTML", "CSS", "React", "Node.js", "Laravel"] },
+  { label: "Databases", items: ["PostgreSQL", "SQLite"] },
+  { label: "Tools & Systems", items: ["Git", "Linux", "Bash", "Docker", "Wireshark", "VirtualBox", "Vite"] },
+  { label: "Other Technologies", items: ["Unity (XR)", "Flutter", "Power BI", "Figma", "Ollama"] },
 ];
 
 export const LANGUAGES = [
@@ -48,7 +49,7 @@ export const LANGUAGES = [
 ];
 
 export const VOLUNTEER = [
-  { org: "FEUP Buddies", role: "Academic Mentor", text: "helping incoming Erasmus students adapt to university life and integrate into the FEUP community." },
+  { org: "FEUP Buddies", role: "Academic Mentor", when: "Sep 2024 — Jun 2026", text: "Helping incoming Erasmus students adapt to university life and integrate into the FEUP community." },
   { org: "Community Outreach", role: "Volunteer", text: "\"Banco Alimentar\", beach cleanups, homeless support." },
 ];
 
@@ -57,7 +58,7 @@ export const GITHUB_USERNAME = "sararibeiro24";
 export const AI_ASSISTANT_URL = "https://sara-ai-assistant.saramribeiro24.workers.dev";
 
 export const SOCIALS = [
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/sara-ribeiro-8357023b6/", image: "linkedin" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/sara-ribeiro22/", image: "linkedin" },
   { name: "GitHub", href: `https://github.com/${GITHUB_USERNAME}`, image: "github" },
   { name: "Email", href: "mailto:saramribeiro24@gmail.com", image: "email" },  
 ];
@@ -67,13 +68,13 @@ export const EDUCATION = [
     name: "Bachelor in Informatics and Computing Engineering",
     where: "Faculty of Engineering, University of Porto",
     when: "Sept 2023 — Jun 2026",
-    text: "Completed a degree focused on the foundations of software development and computing systems."
+    text: "Completed in the standard 3 years, focused on the foundations of software development and computing systems."
   },
   {
     name: "Master in Informatics and Computing Engineering",
     where: "Faculty of Engineering, University of Porto",
     when: "Sept 2026 — Present",
-    text: "Currently pursuing advanced studies in Informatics and Computing Engineering."
+    text: "Interests in computer networks, systems and low-level programming, and immersive technologies."
   }
 
 ];
@@ -105,11 +106,11 @@ export const PROJECTS = [
   {
     role: "Distributed Chat Application ",
     org: "Java",
-    description: "Scalable, multithreaded distributed chatroom built in Java using socket programming, supporting concurrent rooms, user presence, and synchronized messaging.",
+    description: "Scalable, multithreaded distributed chatroom built in Java using socket programming, supporting concurrent rooms, user presence, synchronized messaging, and an AI room using Ollama.",
     points: [
       "Developed a fault-tolerant, multithreaded distributed chatroom system in Java utilizing TCP/UDP sockets for real-time client-server communication.",
       "Engineered concurrency controls and thread-safe data structures to manage concurrent user sessions and eliminate race conditions.",
-      "Implemented core messaging features: multi-channel rooms, private and broadcast messaging, user registration, and active presence tracking.",
+      "Implemented core messaging features: multi-channel rooms, private and broadcast messaging, user registration, active presence tracking, and an AI room using Ollama to answer user questions.",
       "Designed distributed state coordination to ensure message consistency and graceful recovery during client disconnections or network faults.",
     ],
     info: "https://github.com/sararibeiro24/Y3S2-PARALLEL_DISTRIBUTED_COMPUTING/tree/main/assign2",

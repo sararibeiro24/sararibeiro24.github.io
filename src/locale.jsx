@@ -120,7 +120,7 @@ const translations = {
 const portugueseContent = {
   experience: [
     {
-      role: "TA Teaching Assistant",
+      role: "Monitora (Teaching Assistant)",
       org: "Faculdade de Engenharia, Universidade do Porto",
       when: "Set 2026 — Presente",
       points: [
@@ -129,7 +129,7 @@ const portugueseContent = {
       ],
     },
     {
-      role: "Estagiária de Investigação",
+      role: "Bolseira de Iniciação à Investigação (BII)",
       org: "INEGI",
       when: "Out 2025 — Jun 2026",
       points: [
@@ -145,7 +145,7 @@ const portugueseContent = {
       ],
     },
     {
-      role: "Operadora de Loja",
+      role: "Assistente de Loja",
       org: "Pans & Company",
       when: "Jun 2024 — Jul 2025",
       points: [
@@ -158,13 +158,13 @@ const portugueseContent = {
       name: "Licenciatura em Engenharia Informática e Computação",
       where: "Faculdade de Engenharia, Universidade do Porto",
       when: "Set 2023 — Jun 2026",
-      text: "Conclusão de licenciatura focada nos fundamentos do desenvolvimento de software e sistemas de computação.",
+      text: "Concluída nos 3 anos previstos, focada nos fundamentos do desenvolvimento de software e sistemas de computação.",
     },
     {
       name: "Mestrado em Engenharia Informática e Computação",
       where: "Faculdade de Engenharia, Universidade do Porto",
       when: "Set 2026 — Presente",
-      text: "Atualmente a frequentar estudos avançados em Engenharia Informática e Computação.",
+      text: "Interesses em redes de computadores, sistemas, programação de baixo nível e tecnologias imersivas.",
     },
   ],
   projects: [
@@ -193,11 +193,11 @@ const portugueseContent = {
     {
       role: "Distributed Chat Application",
       org: "Java",
-      description: "Chatroom distribuída, escalável e multithread desenvolvida em Java utilizando programação com sockets, suportando salas concorrentes, presença de utilizadores e mensagens sincronizadas.",
+      description: "Chatroom distribuída, escalável e multithread desenvolvida em Java utilizando programação com sockets, suportando salas concorrentes, presença de utilizadores, mensagens sincronizadas e uma sala de IA com Ollama.",
       points: [
         "Desenvolvimento de um sistema de chatroom distribuído e tolerante a falhas em Java, utilizando sockets TCP/UDP para comunicação cliente-servidor em tempo real.",
         "Engenharia de controlos de concorrência e estruturas de dados thread-safe para gerir sessões concorrentes de utilizadores e eliminar condições de corrida.",
-        "Implementação das funcionalidades essenciais de mensagens: salas multicanal, mensagens privadas e de difusão (broadcast), registo de utilizadores e monitorização ativa de presença.",
+        "Implementação das funcionalidades essenciais de mensagens: salas multicanal, mensagens privadas e de difusão (broadcast), registo de utilizadores, monitorização ativa de presença e uma sala de IA com Ollama para responder a perguntas dos utilizadores.",
         "Desenho de coordenação de estado distribuído para garantir consistência de mensagens e recuperação elegante durante desconexões de clientes ou falhas de rede.",
       ],
       info: "https://github.com/sararibeiro24/Y3S2-PARALLEL_DISTRIBUTED_COMPUTING/tree/main/assign2",
@@ -256,10 +256,11 @@ const portugueseContent = {
     },
   ],
   skills: [
-    { label: "Linguagens", items: ["C", "C++", "Java", "C#", "Python", "HTML/CSS", "Prolog"] },
-    { label: "Backend & Data", items: ["Node.js", "PHP", "Laravel", "PostgreSQL", "SQLite"] },
-    { label: "Sistemas & Ferramentas", items: ["Git", "Linux", "Bash", "Docker", "VirtualBox", "Wireshark"] },
-    { label: "Data & XR", items: ["Power BI", "Unity (XR)", "Flutter", "Figma"] },
+    { label: "Linguagens de Programação", items: ["C", "C++", "Java", "C#", "JavaScript", "Python", "PHP", "SQL"] },
+    { label: "Desenvolvimento Web", items: ["HTML", "CSS", "React", "Node.js", "Laravel"] },
+    { label: "Bases de Dados", items: ["PostgreSQL", "SQLite"] },
+    { label: "Ferramentas & Sistemas", items: ["Git", "Linux", "Bash", "Docker", "Wireshark", "VirtualBox", "Vite"] },
+    { label: "Outras Tecnologias", items: ["Unity (XR)", "Flutter", "Power BI", "Figma", "Ollama"] },
   ],
   languages: [
     { ...LANGUAGES[0], name: "Português", level: "Nativo" },
@@ -269,6 +270,7 @@ const portugueseContent = {
     {
       org: "FEUP Buddies",
       role: "Mentora Académica",
+      when: "Set 2024 — Jun 2026",
       text: "Apoio a estudantes Erasmus a adaptarem-se à vida universitária e a integrarem-se na comunidade da FEUP.",
     },
     {
