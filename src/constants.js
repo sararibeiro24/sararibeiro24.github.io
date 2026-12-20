@@ -3,10 +3,9 @@ export const EXPERIENCE = [
   {
     role: "Teaching Assistant",
     org: "Faculty of Engineering, University of Porto",
-    when: "Sept 2026 — Present",
+    when: "Sep 2026 — Dec 2026",
     points: [
-      "Supervised first-year engineering teams across orientation and semester-long project milestones, providing ongoing guidance during classes and project reviews.",
-      "Supported students' academic onboarding while cultivating essential engineering practices in team collaboration, communication, and time management.",
+      "Supervised first-year engineering teams through orientation and semester-long project milestones, giving ongoing guidance in classes and project reviews. Supported students' academic onboarding while helping them build teamwork, communication and time-management habits.",
     ],
   },
   {
@@ -14,7 +13,7 @@ export const EXPERIENCE = [
     org: "INEGI",
     when: "Oct 2025 — Jun 2026",
     points: [
-       "Developed Power BI reports, with a finance report as the main project: data preparation and understanding of Excel data stored in a database, and row-level security (RLS)."
+      "Developed Power BI reports, with a finance report as the main project: data preparation, integration of Excel data stored in a database, and row-level security (RLS).",
     ],
   },
   {

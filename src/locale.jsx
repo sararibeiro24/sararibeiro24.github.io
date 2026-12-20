@@ -120,10 +120,9 @@ const portugueseContent = {
     {
       role: "Monitora (Teaching Assistant)",
       org: "Faculdade de Engenharia, Universidade do Porto",
-      when: "Set 2026 — Presente",
+      when: "Set 2026 — Dez 2026",
       points: [
-        "Supervisão de equipas de estudantes de 1.º ano desde a semana de orientação até aos projetos semestrais, com acompanhamento contínuo nas aulas e revisões de projeto.",
-        "Apoio à integração académica dos estudantes, promovendo boas práticas de engenharia em trabalho em equipa, comunicação e gestão de tempo.",
+        "Supervisão de equipas de estudantes de 1.º ano desde a semana de orientação até aos projetos semestrais, com acompanhamento contínuo nas aulas e revisões de projeto. Apoio à integração académica dos estudantes, ajudando-os a desenvolver hábitos de trabalho em equipa, comunicação e gestão de tempo.",
       ],
     },
     {
@@ -131,7 +130,7 @@ const portugueseContent = {
       org: "INEGI",
       when: "Out 2025 — Jun 2026",
       points: [
-        "Desenvolvimento de relatórios em Power BI, com um relatório financeiro como projeto principal: preparação e compreensão de dados de Excel armazenados numa base de dados, e row-level security (RLS).",
+        "Desenvolvimento de relatórios em Power BI, com um relatório financeiro como projeto principal: preparação de dados, integração de dados de Excel armazenados numa base de dados e row-level security (RLS).",
       ],
     },
     {
