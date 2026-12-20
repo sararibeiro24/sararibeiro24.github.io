@@ -19,9 +19,6 @@ export default function Hero() {
       {/* Hero Headline & Identity */}
       <div className="mt-10 sm:mt-14 flex flex-col lg:flex-row lg:items-end justify-between gap-8 border-b border-neutral-200/60 pb-12">
         <div className="max-w-2xl text-left">
-          <p className="text-neutral-500 font-mono text-xs uppercase tracking-widest mb-3">
-            {t.heroLocation}
-          </p>
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-display font-bold tracking-tight text-neutral-900 leading-[1.05]">
             Sara Ribeiro
           </h1>
