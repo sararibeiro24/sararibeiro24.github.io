@@ -49,10 +49,6 @@ export default function AiAssistant() {
   };
 
   useEffect(() => {
-    if (open) refreshRemaining();
-  }, [open]);
-
-  useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight, behavior: "smooth" });
   }, [messages, loading]);
 
@@ -198,7 +194,10 @@ export default function AiAssistant() {
 
       <button
         type="button"
-        onClick={() => setOpen((o) => !o)}
+        onClick={() => {
+          if (!open) refreshRemaining();
+          setOpen((o) => !o);
+        }}
         aria-label={t.aiTitle}
         aria-expanded={open}
         className="fixed bottom-16 right-5 z-30 inline-flex items-center gap-2 rounded-full border border-neutral-800 bg-neutral-900/95 px-3.5 py-2 text-xs font-medium text-white shadow-lg shadow-neutral-900/10 transition-transform hover:bg-neutral-900 active:scale-95"

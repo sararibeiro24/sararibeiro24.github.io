@@ -10,6 +10,9 @@ export default function Volunteering() {
       <div className="space-y-4">
         {content.volunteering.map((v) => (
           <div key={v.org} className="edu-card p-6">
+            {v.when && (
+              <p className="text-neutral-500 text-xs font-mono mb-1">{v.when}</p>
+            )}
             <div className="flex flex-wrap items-baseline gap-2">
               <span className="font-display font-semibold text-base text-neutral-900">
                 {v.org}
