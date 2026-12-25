@@ -5,6 +5,7 @@ dist
 .gemini
 .agents
 AGENTS.md
+*.docx
 .wrangler/
 .dev.vars*
 .env*
