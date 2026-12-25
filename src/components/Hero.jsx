@@ -5,7 +5,8 @@ import GithubCommitCount from "./GithubCommitCount";
 import { useLocale } from "../locale-context";
 
 export default function Hero() {
-  const { t } = useLocale();
+  const { language, t } = useLocale();
+  const cvFile = language === "pt" ? "CV-SaraRibeiro-PT.pdf" : "CV-SaraRibeiro.pdf";
 
   return (
     <section id="top" className="mx-auto max-w-6xl px-6 pt-3 pb-14 sm:pt-4 sm:pb-20">
@@ -27,8 +28,8 @@ export default function Hero() {
           </p>
           <div className="mt-6 flex items-center gap-3">
             <a
-              href="/CV-SaraRibeiro.pdf"
-              download="CV-SaraRibeiro.pdf"
+              href={`/${cvFile}`}
+              download={cvFile}
               className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2.5 rounded-full bg-neutral-900 text-white hover:bg-neutral-800 transition-all shadow-xs"
             >
               <FileDown size={14} />
